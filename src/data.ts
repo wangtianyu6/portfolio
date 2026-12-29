@@ -21,7 +21,7 @@ export const site = {
   email: '3657460668@qq.com',
   github: 'https://github.com/wangtianyu6',
   upwork: '', // TODO: add Upwork profile URL after signing up
-  fiverr: '' // TODO: add Fiverr profile URL after signing up
+  fiverr: 'https://www.fiverr.com/wangtianyu6' // TODO: add Fiverr profile URL after signing up
 }
 
 export const marqueeItems = [
