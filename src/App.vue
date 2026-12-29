@@ -209,10 +209,10 @@ onBeforeUnmount(() => observer?.disconnect())
           <li>
             <a :href="site.github" target="_blank" rel="noreferrer" class="mono">GitHub ↗</a>
           </li>
-          <li>
+          <li v-if="site.upwork">
             <a :href="site.upwork" target="_blank" rel="noreferrer" class="mono">Upwork ↗</a>
           </li>
-          <li>
+          <li v-if="site.fiverr">
             <a :href="site.fiverr" target="_blank" rel="noreferrer" class="mono">Fiverr ↗</a>
           </li>
         </ul>

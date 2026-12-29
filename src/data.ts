@@ -1,4 +1,5 @@
-// Replace every "TODO" value below with your real links before deploying.
+// Live links are filled in. Remaining TODOs (upwork / fiverr) are added
+// automatically once those profiles exist — the UI hides empty links.
 
 export interface Project {
   index: string
@@ -17,10 +18,10 @@ export interface Project {
 export const site = {
   name: 'Tianyu',
   role: 'Frontend Developer · Vue Specialist',
-  email: 'your.email@example.com', // TODO: replace with your email
-  github: 'https://github.com/your-username', // TODO: replace
-  upwork: 'https://www.upwork.com/freelancers/your-id', // TODO: replace
-  fiverr: 'https://www.fiverr.com/your-username' // TODO: replace
+  email: '3657460668@qq.com',
+  github: 'https://github.com/wangtianyu6',
+  upwork: '', // TODO: add Upwork profile URL after signing up
+  fiverr: '' // TODO: add Fiverr profile URL after signing up
 }
 
 export const marqueeItems = [
@@ -54,8 +55,8 @@ export const projects: Project[] = [
     imageAlt: 'ShopAdmin dashboard with stat cards, revenue chart and recent orders table',
     caption: 'Fig. 01 — Dashboard overview',
     links: [
-      { label: 'Live demo ↗', url: 'https://your-admin-demo.vercel.app', primary: true }, // TODO: replace
-      { label: 'Source code ↗', url: 'https://github.com/your-username/demo-admin' } // TODO: replace
+      { label: 'Live demo ↗', url: 'https://wangtianyu-admin.netlify.app', primary: true },
+      { label: 'Source code ↗', url: 'https://github.com/wangtianyu6/demo-admin' }
     ]
   },
   {
@@ -78,10 +79,10 @@ export const projects: Project[] = [
     links: [
       {
         label: 'Install guide ↗',
-        url: 'https://github.com/your-username/demo-chrome-ext#build--load',
+        url: 'https://github.com/wangtianyu6/demo-chrome-ext#build--load',
         primary: true
-      }, // TODO: replace
-      { label: 'Source code ↗', url: 'https://github.com/your-username/demo-chrome-ext' } // TODO: replace
+      },
+      { label: 'Source code ↗', url: 'https://github.com/wangtianyu6/demo-chrome-ext' }
     ]
   }
 ]
