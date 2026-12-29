@@ -52,6 +52,16 @@ portfolio/
 └── public/screenshots/          # project images
 ```
 
+## Screenshots
+
+| Hero | Work |
+|---|---|
+| ![Hero](screenshots/hero.png) | ![Work](screenshots/work.png) |
+
+| Services | Contact |
+|---|---|
+| ![Services](screenshots/services.png) | ![Contact](screenshots/contact.png) |
+
 ## Deploy
 
 Vercel / Netlify / Cloudflare Pages:
