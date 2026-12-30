@@ -1,7 +1,7 @@
 <script setup lang="ts">
 import { onBeforeUnmount, onMounted } from 'vue'
 import ProjectFeature from '@/components/ProjectFeature.vue'
-import { marqueeItems, projects, services, site, steps } from '@/data'
+import { fiverrGigs, marqueeItems, projects, services, site, steps } from '@/data'
 
 let observer: IntersectionObserver | null = null
 
@@ -205,6 +205,19 @@ onBeforeUnmount(() => observer?.disconnect())
             {{ site.email }} <span aria-hidden="true">↗</span>
           </a>
         </div>
+
+        <div class="fiverr-block reveal">
+          <p class="fiverr-label mono">Prefer Fiverr? Book instantly:</p>
+          <ul class="fiverr-gigs">
+            <li v-for="gig in fiverrGigs" :key="gig.url">
+              <a :href="gig.url" target="_blank" rel="noreferrer">
+                <span class="gig-name">{{ gig.title }}</span>
+                <span class="gig-price mono">{{ gig.price }} ↗</span>
+              </a>
+            </li>
+          </ul>
+        </div>
+
         <ul class="contact-links reveal">
           <li>
             <a :href="site.github" target="_blank" rel="noreferrer" class="mono">GitHub ↗</a>

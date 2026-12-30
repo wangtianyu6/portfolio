@@ -24,6 +24,29 @@ export const site = {
   fiverr: 'https://www.fiverr.com/wangtianyu6' // TODO: add Fiverr profile URL after signing up
 }
 
+export const fiverrGigs = [
+  {
+    title: 'Vue / Nuxt bug fixes & migration',
+    price: 'from $35',
+    url: 'https://www.fiverr.com/wangtianyu6/fix-vue-or-nuxt-bugs-migrate-vue-2-to-3-and-optimize-performance'
+  },
+  {
+    title: 'Vue 3 admin dashboards',
+    price: 'from $150',
+    url: 'https://www.fiverr.com/wangtianyu6/build-a-vue-3-admin-dashboard-or-internal-tool-with-your-api'
+  },
+  {
+    title: 'Chrome extensions (Manifest V3)',
+    price: 'from $80',
+    url: 'https://www.fiverr.com/wangtianyu6/develop-a-custom-chrome-extension-for-your-workflow'
+  },
+  {
+    title: 'React / Next.js landing pages',
+    price: 'from $90',
+    url: 'https://www.fiverr.com/wangtianyu6/build-a-fast-responsive-react-or-nextjs-landing-page-in-48h'
+  }
+]
+
 export const marqueeItems = [
   'Vue 3',
   'Nuxt',
